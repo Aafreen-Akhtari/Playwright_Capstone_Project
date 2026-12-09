@@ -1,0 +1,23 @@
+{
+  "newUserTemplate": {
+    "name": "QA Tester",
+    "password": "Test@12345",
+    "birthDay": "10",
+    "birthMonth": "May",
+    "birthYear": "1995",
+    "firstName": "QA",
+    "lastName": "Tester",
+    "company": "Perficient",
+    "address": "12 Test Street",
+    "address2": "Suite 5",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "zipcode": "400001",
+    "mobile": "9999999999"
+  },
+  "invalidLogins": [
+    { "description": "unknown email", "email": "no_such_user_123@example.com", "password": "Wrong@123" },
+    { "description": "empty-looking password", "email": "another_fake_user@example.com", "password": "x" }
+  ]
+}
