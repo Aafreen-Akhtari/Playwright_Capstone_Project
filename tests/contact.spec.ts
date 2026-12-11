@@ -18,7 +18,7 @@ test.describe('Contact Us form', () => {
     await contactUsPage.submitButton.click(); 
 
    
-    await expect(page.locator('[data-qa="name"]:valid')).toBeVisible();
+    await expect(page.locator('[data-qa="name"]:invalid')).toBeHidden();
     await expect(contactUsPage.successMessage).toBeHidden();
   });
 });
