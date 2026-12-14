@@ -11,10 +11,10 @@ export default defineConfig({
   outputDir: './reports/test-results',
 
   // Max time ONE test may run (60 seconds)
-  timeout: 60_000,
+  timeout: 30_000,
 
   // Max time an "expect(...)" waits before failing (10 seconds)
-  expect: { timeout: 60_000 },
+  expect: { timeout: 30_000 },
 
   fullyParallel: true,
 

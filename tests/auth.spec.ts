@@ -9,13 +9,13 @@ test.describe('Authentication', () => {
     await expect(homePage.loggedInLabel).toContainText(loggedInUser.name);
 
     await homePage.logout();
-    await expect(loginPage.loginHeading).toBeVisible(); // back on login page
+    await expect(loginPage.loginHeading).toBeVisible(); 
 
     await loginPage.login(loggedInUser.email, loggedInUser.password);
     await expect(homePage.loggedInLabel).toContainText(loggedInUser.name);
   });
 
-  // TEST 2: DATA DRIVEN - this loop creates one test per row in users.json -> invalidLogins
+  
   for (const data of users.invalidLogins) {
     test(`login fails for ${data.description}`, async ({ homePage, loginPage }) => {
       await homePage.goto();

@@ -1,9 +1,8 @@
-// pages/CheckoutPage.ts
-// Page Object for /checkout (review order) AND /payment (card details) AND the success page.
+
 import { Page, Locator } from '@playwright/test';
 import { BasePage } from './BasePage';
 
-// The shape of the card data stored in testdata/payment.json
+
 export type PaymentData = {
   nameOnCard: string;
   cardNumber: string;

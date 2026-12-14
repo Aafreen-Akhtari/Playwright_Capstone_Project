@@ -19,7 +19,7 @@ export class LoginPage extends BasePage {
     this.loginPassword = page.getByTestId('login-password');
     this.loginButton = page.getByTestId('login-button');
     this.loginError = page.getByText('Your email or password is incorrect!');
-    this.signupName = page.getByTestId('signup-name');
+    this.signupName = page.locator('[data-qa="signup-name"]')
     this.signupEmail = page.getByTestId('signup-email');
     this.signupButton = page.getByTestId('signup-button');
   }
@@ -32,6 +32,7 @@ export class LoginPage extends BasePage {
   }
 
   async startSignup(name: string, email: string) {
+    await this.page.waitForLoadState('load');
     await this.signupName.fill(name);
     await this.signupEmail.fill(email);
     await this.signupButton.click();
